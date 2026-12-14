@@ -287,7 +287,7 @@ public class BikeState : MonoBehaviour {
     }
 
     bool processMotionData(byte[] data) {
-        wheelSpeed = BitConverter.ToUInt16(new byte[] { data[2], data[3] }) / 100;
+        wheelSpeed = BitConverter.ToUInt16(new byte[] { data[2], data[3] }) / 100f;
         wheelRPMFromSpeed();
         return true;
     }
